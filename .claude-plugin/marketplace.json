@@ -1,0 +1,14 @@
+{
+  "name": "acto-plugins",
+  "metadata": { "description": "Connect Claude to ActoToDoList for task planning, reports and updates." },
+  "owner": {
+    "name": "ActoToDoList"
+  },
+  "plugins": [
+    {
+      "name": "actotodolist",
+      "source": "./claude",
+      "description": "Review My Day, export reports and update tasks in your Acto account."
+    }
+  ]
+}

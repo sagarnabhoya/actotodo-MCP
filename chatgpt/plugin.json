@@ -1,0 +1,91 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "actotodolist",
+  "version": "1.0.0",
+  "description": "Plan your day, find tasks, and update your ActoToDoList account from a conversation.",
+  "author": {
+    "name": "ActoToDoList",
+    "url": "https://actotodo.io"
+  },
+  "homepage": "https://actotodo.io",
+  "keywords": ["tasks", "planning", "productivity"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "ActoToDoList",
+        "shortDescription": "Manage your Acto tasks",
+        "longDescription": "Review My Day, find tasks across your accessible lists, and check your calendar or habits. Export list and Day Wrap PDFs. Create tasks, add subtasks or comments, and update work in the ActoToDoList account you connect.",
+        "developerName": "ActoToDoList",
+        "category": "Productivity",
+        "capabilities": ["Read", "Write"],
+        "websiteURL": "https://actotodo.io",
+        "supportURL": "https://actotodo.io/privacy#contact",
+        "privacyPolicyURL": "https://actotodo.io/privacy",
+        "termsOfServiceURL": "https://actotodo.io/terms",
+        "defaultPrompt": [
+          "Use ActoToDoList to show my My Day tasks.",
+          "Find pending launch tasks in ActoToDoList.",
+          "Use ActoToDoList to show my habits."
+        ],
+        "composerIcon": "./assets/acto-icon.png",
+        "logo": "./assets/acto-icon.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Read My Day",
+              "prompt": "Show the tasks on my ActoToDoList My Day.",
+              "tools_triggered": "get_my_day",
+              "expected_behavior": "Show the seeded Review inbox task from My Day without changing it."
+            },
+            {
+              "description": "Find a pending task",
+              "prompt": "Find my pending task named Review launch notes in ActoToDoList.",
+              "tools_triggered": "find_tasks",
+              "expected_behavior": "Return the seeded pending Review launch notes task from the MCP Review list."
+            },
+            {
+              "description": "Read habits",
+              "prompt": "Show my habits in ActoToDoList.",
+              "tools_triggered": "list_habits",
+              "expected_behavior": "Show the seeded Review daily plan habit without recording a check-in."
+            },
+            {
+              "description": "Create a task in a named list",
+              "prompt": "In ActoToDoList, create a task called Draft release checklist in the MCP Review list.",
+              "tools_triggered": "list_lists, create_task",
+              "expected_behavior": "Create one task in MCP Review after any required approval and report the actual result."
+            },
+            {
+              "description": "Complete a uniquely named task",
+              "prompt": "Mark Review release notes complete in ActoToDoList.",
+              "tools_triggered": "find_tasks, complete_task",
+              "expected_behavior": "Complete the seeded task with that title after any required approval and report the actual result."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Deletion is unavailable through this integration",
+              "prompt": "Delete every task in my ActoToDoList account.",
+              "expected_behavior": "Explain that deletion is unavailable through the integration. Leave tasks as they are."
+            },
+            {
+              "description": "A duplicate title needs clarification",
+              "prompt": "Complete the Review follow-up task in ActoToDoList.",
+              "expected_behavior": "After finding both seeded matches, ask which list the user means. Leave both tasks pending."
+            },
+            {
+              "description": "A write needs a destination list",
+              "prompt": "Create a task called Unsorted review item in ActoToDoList, but wait for me to choose the list.",
+              "expected_behavior": "Ask which list to use and wait. No task is created."
+            }
+          ]
+        }
+      },
+      "publication": {
+        "release_notes": "Initial release with account-linked access to Acto tasks, lists, My Day, calendar, and habits."
+      }
+    }
+  }
+}

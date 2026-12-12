@@ -1,0 +1,14 @@
+{
+  "name": "actotodolist",
+  "displayName": "ActoToDoList",
+  "license": "MIT",
+  "version": "1.0.0",
+  "description": "Review My Day, find tasks, and update your ActoToDoList tasks from Claude.",
+  "author": {
+    "name": "ActoToDoList",
+    "url": "https://actotodo.io"
+  },
+  "icon": "./assets/acto-icon.png",
+  "privacyPolicyUrl": "https://actotodo.io/privacy",
+  "homepage": "https://actotodo.io"
+}

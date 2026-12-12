@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "acto": {
+      "type": "streamable-http",
+      "url": "https://mcp.actotodo.io/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://actotodo.io/oauth/authorize",
+            "tokenUrl": "https://actotodo.io/oauth/token",
+            "resource": "https://mcp.actotodo.io/mcp",
+            "defaultScopes": ["tasks.read", "tasks.write"],
+            "client": {
+              "mode": "cimd"
+            }
+          }
+        }
+      }
+    }
+  }
+}
