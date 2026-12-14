@@ -1,4 +1,4 @@
-# ActoToDoList for Gemini
+# acto todo for Gemini
 
 Google publishes remote MCP integrations as Connected Apps. This folder contains the listing and icon for Google Connected Console. Developer access to the Connected Apps Platform is required. Google provides an [application for preview access](https://developers.google.com/connected-apps/).
 
@@ -6,9 +6,9 @@ Google publishes remote MCP integrations as Connected Apps. This folder contains
 
 | Field | Value |
 | --- | --- |
-| Name | ActoToDoList |
+| Name | acto todo |
 | Category | Productivity |
-| Description | Review My Day, find tasks, check your calendar and habits, and update work in your ActoToDoList account. |
+| Description | Review My Day, find tasks, check your calendar and habits, and update work in your acto todo account. |
 | Icon | [Acto icon](assets/acto-icon.png) |
 | Website | https://actotodo.io |
 | Privacy policy | https://actotodo.io/privacy |
@@ -27,9 +27,9 @@ Enable `list_lists`, `get_list_pdf` and `get_day_wrap_pdf`. For a list PDF resol
 
 ### Example prompts
 
-- @ActoToDoList show me the tasks on My Day.
-- @ActoToDoList find pending tasks with launch in the title.
-- Show my calendar for the next seven days using ActoToDoList.
+- @acto todo show me the tasks on My Day.
+- @acto todo find pending tasks with launch in the title.
+- Show my calendar for the next seven days using acto todo.
 
 ## Configure, preview, and submit
 

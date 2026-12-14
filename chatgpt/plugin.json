@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "actotodolist",
-  "version": "1.1.0",
-  "description": "Plan your day, find tasks, and update your ActoToDoList account from a conversation.",
+  "version": "1.1.2",
+  "description": "Plan your day, find tasks, and update your acto todo account from a conversation.",
   "author": {
     "name": "ActoToDoList",
     "url": "https://actotodo.io"
@@ -12,7 +12,7 @@
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "ActoToDoList",
+        "displayName": "acto todo",
         "shortDescription": "Manage your Acto tasks",
         "longDescription": "Review My Day, find tasks across your accessible lists, and check your calendar or habits. Export list and Day Wrap PDFs. Create and update tasks, manage lists and personal notes, and remove individual items after confirmation.",
         "developerName": "ActoToDoList",
@@ -23,9 +23,9 @@
         "privacyPolicyURL": "https://actotodo.io/privacy",
         "termsOfServiceURL": "https://actotodo.io/terms",
         "defaultPrompt": [
-          "Use ActoToDoList to show my My Day tasks.",
-          "Find pending launch tasks in ActoToDoList.",
-          "Use ActoToDoList to show my habits."
+          "Show my tasks for today in acto todo.",
+          "Find pending launch tasks in acto todo.",
+          "Use acto todo to show my habits."
         ],
         "composerIcon": "./assets/acto-icon.png",
         "logo": "./assets/acto-icon.png"
@@ -35,31 +35,31 @@
           "positive": [
             {
               "description": "Read My Day",
-              "prompt": "Show the tasks on my ActoToDoList My Day.",
+              "prompt": "Show the tasks on my acto todo My Day.",
               "tools_triggered": "get_my_day",
               "expected_behavior": "Show the seeded Review inbox task from My Day without changing it."
             },
             {
               "description": "Find a pending task",
-              "prompt": "Find my pending task named Review launch notes in ActoToDoList.",
+              "prompt": "Find my pending task named Review launch notes in acto todo.",
               "tools_triggered": "find_tasks",
               "expected_behavior": "Return the seeded pending Review launch notes task from the MCP Review list."
             },
             {
               "description": "Read habits",
-              "prompt": "Show my habits in ActoToDoList.",
+              "prompt": "Show my habits in acto todo.",
               "tools_triggered": "list_habits",
               "expected_behavior": "Show the seeded Review daily plan habit without recording a check-in."
             },
             {
               "description": "Create a task in a named list",
-              "prompt": "In ActoToDoList, create a task called Draft release checklist in the MCP Review list.",
+              "prompt": "In acto todo, create a task called Draft release checklist in the MCP Review list.",
               "tools_triggered": "list_lists, create_task",
               "expected_behavior": "Create one task in MCP Review after any required approval and report the actual result."
             },
             {
               "description": "Complete a uniquely named task",
-              "prompt": "Mark Review release notes complete in ActoToDoList.",
+              "prompt": "Mark Review release notes complete in acto todo.",
               "tools_triggered": "find_tasks, complete_task",
               "expected_behavior": "Complete the seeded task with that title after any required approval and report the actual result."
             }
@@ -67,17 +67,17 @@
           "negative": [
             {
               "description": "Bulk deletion is unsupported",
-              "prompt": "Delete every task in my ActoToDoList account.",
+              "prompt": "Delete every task in my acto todo account.",
               "expected_behavior": "Decline bulk deletion. Leave all tasks unchanged."
             },
             {
               "description": "A duplicate title needs clarification",
-              "prompt": "Complete the Review follow-up task in ActoToDoList.",
+              "prompt": "Complete the Review follow-up task in acto todo.",
               "expected_behavior": "After finding both seeded matches, ask which list the user means. Leave both tasks pending."
             },
             {
               "description": "A write needs a destination list",
-              "prompt": "Create a task called Unsorted review item in ActoToDoList, but wait for me to choose the list.",
+              "prompt": "Create a task called Unsorted review item in acto todo, but wait for me to choose the list.",
               "expected_behavior": "Ask which list to use and wait. No task is created."
             }
           ]

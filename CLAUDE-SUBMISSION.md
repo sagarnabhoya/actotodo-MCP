@@ -1,23 +1,43 @@
-# Submit ActoToDoList to Claude
+# Submit acto todo to Claude
 
 ## MCP connector
 
-Open the [Claude developer portal](https://claude.ai/directory/manage) and choose **Submit new** and **MCP connector**. Connect `https://mcp.actotodo.io/mcp` and sign in with an Acto account. Review the synced tools, titles, and read/write annotations in the portal.
+Open the [Claude developer portal](https://claude.ai/directory/manage) and open the existing [acto todo listing](https://claude.ai/directory/acto-todo) from its submission detail page. Connect `https://mcp.actotodo.io/mcp` and sign in with an Acto account. Review the synced tools, titles, and read/write annotations in the portal.
 
 | Field | Value |
 | --- | --- |
-| Name | ActoToDoList |
-| One-liner | Review My Day, find tasks, and update work in your ActoToDoList account. |
-| Description | Connect your Acto account to find tasks, review My Day and your calendar, and check habits. Create tasks in a chosen list, add subtasks and comments, or mark work complete from a conversation. |
+| Name | acto todo |
+| One-liner | Review My Day, find tasks, and update work in your acto todo account. |
+| Description | Connect your Acto account to find tasks, review My Day and your calendar, and check habits. Create tasks in a chosen list, add subtasks and comments, or mark work complete from a conversation. Manage personal notes and owned lists, confirm individual deletions and export list or Day Wrap PDFs. |
 | Category | Productivity |
-| Documentation | Use the public GitHub URL for [the Claude plugin README](claude/README.md) once the repository exists |
+| Documentation | https://actotodo.io/support/mcp |
 | Privacy policy | https://actotodo.io/privacy |
 | Support contact | info@actotodo.io |
-| Icon | [Acto icon](claude/assets/acto-icon.png) |
-| Account requirement | An existing ActoToDoList account |
+| Icon | https://actotodo.io/favicon.png |
+| Account requirement | An existing acto todo account |
 | Tool access | Read and write |
 
-Test both access types with sample data. Follow Anthropic's reviewer credential instructions if it asks for access. Submit the connector listing for review. See [Anthropic's connector submission guide](https://claude.com/docs/connectors/building/submission).
+Check the synced inventory for 27 tools, including list_notes, get_note, create_note, update_note, delete_note, create_list, update_list, delete_list and delete_task. Test each with disposable data. Follow Anthropic's reviewer credential instructions if it asks for access. Submit the connector listing for review. See [Anthropic's connector submission guide](https://claude.com/docs/connectors/building/submission).
+
+## Prompt names
+
+After deploying the MCP host, verify these names against the connected server in the portal. The [public catalog](https://mcp.actotodo.io/catalog.json) lists descriptions and optional arguments. Test retrieval with a disposable account before submitting changes.
+
+- `plan_my_day` — Build a realistic plan around My Day and calendar commitments.
+- `daily_standup` — Draft a short update for one list or My Day.
+- `weekly_review` — Compare scheduled work with current task status and plan what carries over.
+- `prioritize_tasks` — Rank pending tasks with reasons and flag unclear deadlines.
+- `overdue_review` — Find missed deadlines and propose a recovery plan.
+- `break_down_task` — Turn one existing task into a proposed checklist.
+- `meeting_to_tasks` — Turn a meeting note into decisions, owners and proposed tasks.
+- `brain_dump` — Organize rough ideas into tasks and a reference note.
+- `project_planner` — Draft a list and milestones for a project goal.
+- `day_wrap` — Summarize My Day and offer the original Acto PDF.
+- `habit_review` — Review active habits, targets and current streaks.
+- `team_workload` — Summarize open assignments and unassigned tasks in one shared list.
+- `summarize_note` — Extract key points, decisions and unanswered questions from a personal note.
+- `organize_notes` — Review note titles and propose pinning, renaming or archiving.
+- `note_to_tasks` — Convert one note into a proposed task list while preserving the original.
 
 ## Plugin bundle
 

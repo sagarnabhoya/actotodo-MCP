@@ -1,6 +1,6 @@
-# ActoToDoList
+# acto todo
 
-Connect your ActoToDoList account to Claude to review My Day, look up tasks, check your calendar or habits, and update work as you go. The plugin includes a planning skill that helps Claude find the right task or list before making a change.
+Connect your acto todo account to Claude to review My Day, look up tasks, check your calendar or habits, and update work as you go. You can also search and edit personal notes, create and archive lists, or confirm removal of an individual item. The plugin includes a planning skill that helps Claude find the right task or list before making a change.
 
 Run these commands in Claude Code.
 
@@ -9,9 +9,9 @@ Run these commands in Claude Code.
 /plugin install actotodolist@acto-plugins
 ```
 
-Open the plugin's Connectors section, connect ActoToDoList, and sign in to your Acto account. Ask for a list PDF or today's Day Wrap PDF to receive the original web export when attachments are supported. Try asking Claude to show your My Day tasks or find pending tasks in a named Acto list.
+Open the plugin's Connectors section, connect acto todo, and sign in to your Acto account. Ask for a list PDF or today's Day Wrap PDF to receive the original web export when attachments are supported. Try asking Claude to show your My Day tasks or find pending tasks in a named Acto list.
 
-[Website](https://actotodo.io) · [Support](https://actotodo.io/privacy#contact) · [Privacy policy](https://actotodo.io/privacy) · [Terms](https://actotodo.io/terms)
+[Website](https://actotodo.io) · [Support](https://actotodo.io/support/mcp#contact) · [Privacy policy](https://actotodo.io/privacy) · [Terms](https://actotodo.io/terms)
 
 ## License
 

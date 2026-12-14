@@ -1,9 +1,9 @@
 {
   "name": "actotodolist",
-  "displayName": "ActoToDoList",
+  "displayName": "acto todo",
   "license": "MIT",
-  "version": "1.0.0",
-  "description": "Review My Day, find tasks, and update your ActoToDoList tasks from Claude.",
+  "version": "1.1.0",
+  "description": "Plan your day, manage tasks, lists and notes, and export reports from Claude.",
   "author": {
     "name": "ActoToDoList",
     "url": "https://actotodo.io"
