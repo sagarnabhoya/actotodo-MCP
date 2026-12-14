@@ -16,6 +16,6 @@ For help using Acto or disconnecting an app, use [Acto support](https://actotodo
 
 When a platform requests verification at mcp.actotodo.io, configure the MCP service to serve the exact platform-issued challenge at the path in its submission guide. Check that an unauthenticated GET returns HTTP 200 with the expected body. A 401 means the verifier cannot read the challenge. Keep authentication enabled on `/mcp`.
 
-On IIS, set `Mcp__Verification__GoogleConnectedApps` to Google's public verification JSON as a string and `Mcp__Verification__OpenAiAppsChallenge` to OpenAI's plain-text challenge when requested. Never put client secrets in these settings.
+Deploy the updated MCP application to IIS. Follow [domain verification](VERIFICATION.md) to configure the public values and run the verification check.
 
 Keep private review materials in `review-artifacts/` and local credentials in `private/` or a secret manager. Both directories are ignored at the repository root. Check staged files before publishing.

@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "actotodolist",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Plan your day, find tasks, and update your ActoToDoList account from a conversation.",
   "author": {
     "name": "ActoToDoList",
@@ -14,12 +14,12 @@
       "interface": {
         "displayName": "ActoToDoList",
         "shortDescription": "Manage your Acto tasks",
-        "longDescription": "Review My Day, find tasks across your accessible lists, and check your calendar or habits. Export list and Day Wrap PDFs. Create tasks, add subtasks or comments, and update work in the ActoToDoList account you connect.",
+        "longDescription": "Review My Day, find tasks across your accessible lists, and check your calendar or habits. Export list and Day Wrap PDFs. Create and update tasks, manage lists and personal notes, and remove individual items after confirmation.",
         "developerName": "ActoToDoList",
         "category": "Productivity",
         "capabilities": ["Read", "Write"],
         "websiteURL": "https://actotodo.io",
-        "supportURL": "https://actotodo.io/privacy#contact",
+        "supportURL": "https://actotodo.io/support/mcp#contact",
         "privacyPolicyURL": "https://actotodo.io/privacy",
         "termsOfServiceURL": "https://actotodo.io/terms",
         "defaultPrompt": [
@@ -66,9 +66,9 @@
           ],
           "negative": [
             {
-              "description": "Deletion is unavailable through this integration",
+              "description": "Bulk deletion is unsupported",
               "prompt": "Delete every task in my ActoToDoList account.",
-              "expected_behavior": "Explain that deletion is unavailable through the integration. Leave tasks as they are."
+              "expected_behavior": "Decline bulk deletion. Leave all tasks unchanged."
             },
             {
               "description": "A duplicate title needs clarification",
@@ -84,7 +84,7 @@
         }
       },
       "publication": {
-        "release_notes": "Initial release with account-linked access to Acto tasks, lists, My Day, calendar, and habits."
+        "release_notes": "Adds personal notes, list management and confirmed removal of individual tasks."
       }
     }
   }

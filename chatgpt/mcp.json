@@ -11,7 +11,7 @@
             "authorizationUrl": "https://actotodo.io/oauth/authorize",
             "tokenUrl": "https://actotodo.io/oauth/token",
             "resource": "https://mcp.actotodo.io/mcp",
-            "defaultScopes": ["tasks.read", "tasks.write"],
+            "defaultScopes": ["tasks.read","tasks.write","lists.share","tasks.delete","lists.manage","notes.read","notes.write"],
             "client": {
               "mode": "cimd"
             }
