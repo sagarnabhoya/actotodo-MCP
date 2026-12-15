@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "actotodolist",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Plan your day, find tasks, and update your acto todo account from a conversation.",
   "author": {
     "name": "ActoToDoList",

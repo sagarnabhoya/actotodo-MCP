@@ -39,7 +39,7 @@ After deploying the MCP host, verify these names against the connected server in
 - `organize_notes` — Review note titles and propose pinning, renaming or archiving.
 - `note_to_tasks` — Convert one note into a proposed task list while preserving the original.
 
-## Connector refresh for server 1.2.0
+## Connector refresh for server 1.2.1
 
 Edit the existing listing. Under Listing choose Add custom icon URL and paste the icon above. Check its preview. Use the deployed [catalog](https://mcp.actotodo.io/catalog.json) to verify the exact enabled inventory before submitting. Use the existing OAuth connection and refresh discovery. The plugin bundle version is independent of the connector.
 
@@ -47,9 +47,10 @@ Edit the existing listing. Under Listing choose Add custom icon URL and paste th
 
 add_list_member, add_subtask, add_task_comment, complete_task, create_list, create_note, create_task, delete_list, delete_note, delete_task, find_tasks, get_calendar, get_day_wrap_html, get_day_wrap_pdf, get_list_pdf, get_my_day, get_note, get_task, list_habits, list_lists, list_members, list_notes, log_habit, set_task_my_day, update_list, update_note, update_task
 
-**Optional tools (up to 33 total)**
+**Optional tools (up to 35 total)**
 
 - Shared notes (recipient opt-in, read only) ? list_shared_notes, get_shared_note
+- List types — get_list_types, change_list_type
 - Issue metadata ? get_issue_details, save_issue_details
 - Issue workflow ? get_issue_workflow, change_issue_workflow
 
