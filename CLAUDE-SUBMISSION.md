@@ -13,11 +13,11 @@ Open the [Claude developer portal](https://claude.ai/directory/manage) and open 
 | Documentation | https://actotodo.io/support/mcp |
 | Privacy policy | https://actotodo.io/privacy |
 | Support contact | info@actotodo.io |
-| Icon | https://actotodo.io/favicon.png |
+| Icon | https://actotodo.io/icon-192.png |
 | Account requirement | An existing acto todo account |
 | Tool access | Read and write |
 
-Check the synced inventory for 27 tools, including list_notes, get_note, create_note, update_note, delete_note, create_list, update_list, delete_list and delete_task. Test each with disposable data. Follow Anthropic's reviewer credential instructions if it asks for access. Submit the connector listing for review. See [Anthropic's connector submission guide](https://claude.com/docs/connectors/building/submission).
+Check the synced inventory against the deployed catalog. There are 27 base tools, including list_notes, get_note, create_note, update_note, delete_note, create_list, update_list, delete_list and delete_task. Test each with disposable data. Follow Anthropic's reviewer credential instructions if it asks for access. Submit the connector listing for review. See [Anthropic's connector submission guide](https://claude.com/docs/connectors/building/submission).
 
 ## Prompt names
 
@@ -38,6 +38,28 @@ After deploying the MCP host, verify these names against the connected server in
 - `summarize_note` — Extract key points, decisions and unanswered questions from a personal note.
 - `organize_notes` — Review note titles and propose pinning, renaming or archiving.
 - `note_to_tasks` — Convert one note into a proposed task list while preserving the original.
+
+## Connector refresh for server 1.2.0
+
+Edit the existing listing. Under Listing choose Add custom icon URL and paste the icon above. Check its preview. Use the deployed [catalog](https://mcp.actotodo.io/catalog.json) to verify the exact enabled inventory before submitting. Use the existing OAuth connection and refresh discovery. The plugin bundle version is independent of the connector.
+
+**Base tools (27)**
+
+add_list_member, add_subtask, add_task_comment, complete_task, create_list, create_note, create_task, delete_list, delete_note, delete_task, find_tasks, get_calendar, get_day_wrap_html, get_day_wrap_pdf, get_list_pdf, get_my_day, get_note, get_task, list_habits, list_lists, list_members, list_notes, log_habit, set_task_my_day, update_list, update_note, update_task
+
+**Optional tools (up to 33 total)**
+
+- Shared notes (recipient opt-in, read only) ? list_shared_notes, get_shared_note
+- Issue metadata ? get_issue_details, save_issue_details
+- Issue workflow ? get_issue_workflow, change_issue_workflow
+
+**Prompt names (15 unchanged)**
+
+brain_dump, break_down_task, daily_standup, day_wrap, habit_review, meeting_to_tasks, note_to_tasks, organize_notes, overdue_review, plan_my_day, prioritize_tasks, project_planner, summarize_note, team_workload, weekly_review
+
+**Suggested listing text with all options enabled**
+
+Review your day, organize tasks and notes, and export list or Day Wrap PDFs. Read shared notes you have enabled for connected apps. Track software issues, move work through review and QA, check blockers and attach development links. Changes respect your Acto account permissions.
 
 ## Plugin bundle
 
