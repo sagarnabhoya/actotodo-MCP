@@ -43,3 +43,7 @@ Enable `list_lists`, `get_list_pdf` and `get_day_wrap_pdf`. For a list PDF resol
 The **Copy redirect URI** button in Gemini's custom connection is for that testing flow. If it rejects the callback, compare that exact URI with Acto's allowed callbacks for the client that Gemini is using. The published app has its own console-provided redirects.
 
 See Google's [prerequisites](https://developers.google.com/connected-apps/gpc/prerequisites), [OAuth guide](https://developers.google.com/connected-apps/mcp/oauth), and [publishing steps](https://developers.google.com/connected-apps/gpc/perform-the-steps).
+
+## Optional capabilities
+
+When enabled on the server, reviewers can test issue metadata and explicitly authorized shared notes. Shared note access is read-only and requires both acceptance and recipient consent. Issue changes require task read and write access, list permissions and a plan that includes issue management.

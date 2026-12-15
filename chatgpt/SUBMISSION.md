@@ -1,6 +1,6 @@
 # Submit ActoToDoList to ChatGPT
 
-1. From the repository root, run `powershell -NoProfile -File .\Build-ChatGPTPackage.ps1`. The upload ZIP is `dist/actotodolist-chatgpt-1.1.2.zip`.
+1. From the repository root, run `powershell -NoProfile -File .\Build-ChatGPTPackage.ps1`. The upload ZIP is `dist/actotodolist-chatgpt-1.1.3.zip`.
 2. Select the organization and project that will own the plugin in OpenAI Platform. Complete developer verification and upload the ZIP from **Plugins**. Confirm the listing imports its icon, support and policy links, planning skill, and five positive and three negative review cases.
 3. In **MCPs**, complete OAuth setup and scan the tools. The package selects Client ID Metadata Documents (CIMD) for automatic registration with the Acto OAuth issuer. If discovery, authorization, or token exchange fails, compare the exact client metadata URL and callback shown by OpenAI with the Acto issuer configuration. When an extra value is required, use `ACTO_MCP_METADATA_URLS` or `ACTO_MCP_DCR_REDIRECT_URIS` in the Acto web/OAuth service, respectively, then redeploy and retest. Confirm the callback is accepted for the client actually used by the draft.
 4. Serve the challenge from the HTTPS origin specified by OpenAI at `/.well-known/openai-apps-challenge`. The response body needs to be the exact plain-text token issued for this draft.
